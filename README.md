@@ -1,5 +1,5 @@
 [![GitHub release](https://flat.badgen.net/github/release/FrikandelbroodjeCommunity/ZombieDoorBreaking-LabAPI/)](https://github.com/FrikandelbroodjeCommunity/ZombieDoorBreaking-LabAPI/releases/latest)
-[![LabAPI Version](https://flat.badgen.net/static/LabAPI%20Version/v1.1.2)](https://github.com/northwood-studios/LabAPI)
+[![LabAPI Version](https://flat.badgen.net/static/LabAPI%20Version/v2.0.0)](https://github.com/northwood-studios/LabAPI)
 [![Original](https://flat.badgen.net/static/Original/SnivyFilms?icon=github)](https://github.com/SnivyFilms/ZombieDoorBreaking)
 [![License](https://flat.badgen.net/github/license/FrikandelbroodjeCommunity/ZombieDoorBreaking-LabAPI/)](https://github.com/FrikandelbroodjeCommunity/ZombieDoorBreaking-LabAPI/blob/master/LICENSE)
 
